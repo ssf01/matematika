@@ -21,12 +21,12 @@ jobs:
       - uses: actions/checkout@v7
 
       # Astro 7 needs Node >= 22.23.4 (the astro CLI runs on Node even via `bun run`).
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .node-version
 
       # Astro 7 needs Node >= 22.23.4 (the astro CLI runs on Node even via `bun run`).
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .node-version
 
